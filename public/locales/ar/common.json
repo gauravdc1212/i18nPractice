@@ -1,0 +1,13 @@
+{
+  "appName": "لوحة تحكم React",
+  "welcome": "مرحبًا",
+  "changeLanguage": "تغيير اللغة",
+
+  "welcomeUser": "مرحبًا، {{name}}!",
+
+  "messages": "لديك {{count}} رسائل",
+
+  "notification_one": "{{count}} إشعار",
+
+  "notification_other": "{{count}} إشعارات"
+}

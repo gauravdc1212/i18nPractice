@@ -1,0 +1,15 @@
+{
+  "title": "Profil",
+
+  "description": "Gérez les paramètres de votre profil",
+
+  "name": "Nom",
+
+  "email": "E-mail",
+
+  "role": "Rôle",
+
+  "location": "Emplacement",
+
+  "editProfile": "Modifier le profil"
+}

@@ -1,0 +1,9 @@
+{
+  "appName": "Tableau de bord React i18n",
+  "welcome": "Bienvenue",
+  "changeLanguage": "Changer de langue",
+
+  "welcomeUser": "Bienvenue, {{name}}!",
+
+  "messages": "Vous avez {{count}} messages"
+}

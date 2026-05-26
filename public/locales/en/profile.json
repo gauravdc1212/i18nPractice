@@ -1,0 +1,15 @@
+{
+  "title": "Profile",
+
+  "description": "Manage your profile settings",
+
+  "name": "Name",
+
+  "email": "Email",
+
+  "role": "Role",
+
+  "location": "Location",
+
+  "editProfile": "Edit Profile"
+}

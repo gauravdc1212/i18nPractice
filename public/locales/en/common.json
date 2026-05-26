@@ -1,0 +1,12 @@
+{
+  "appName": "React i18n Dashboard",
+  "welcome": "Welcome",
+  "changeLanguage": "Change Language",
+
+  "welcomeUser": "Welcome, {{name}}!",
+
+  "messages": "You have {{count}} messages",
+
+  "notification_one": "{{count}} notification",
+  "notification_other": "{{count}} notifications"
+}

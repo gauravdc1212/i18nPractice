@@ -1,0 +1,13 @@
+{
+  "title": "Tableau de bord",
+
+  "description": "Ceci est la page du tableau de bord",
+
+  "totalUsers": "Nombre total d'utilisateurs",
+
+  "totalRevenue": "Revenu total",
+
+  "totalOrders": "Commandes totales",
+
+  "analytics": "Vue analytique"
+}

@@ -1,0 +1,12 @@
+{
+  "appName": "रिएक्ट i18n डैशबोर्ड",
+  "welcome": "स्वागत है",
+  "changeLanguage": "भाषा बदलें",
+
+  "welcomeUser": "स्वागत है, {{name}}!",
+
+  "messages": "आपके पास {{count}} संदेश हैं",
+
+  "notification_one": "{{count}} अधिसूचना",
+  "notification_other": "{{count}} अधिसूचनाएं"
+}
